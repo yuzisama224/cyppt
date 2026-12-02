@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*_build/
+build/
+*.pptx
+*.docx
+!skills/**/assets/*.pptx
+.DS_Store

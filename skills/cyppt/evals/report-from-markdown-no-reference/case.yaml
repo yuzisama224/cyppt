@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: report-from-markdown-no-reference
+expected_outcome: |
+  A native, editable .pptx of roughly 8-14 slides built from the Markdown summary, styled from a
+  guizang-ppt-skill theme (the reply names the style), with the source's chapter structure, native
+  charts or tables for the channel numbers, speaker notes on content slides, no overflowing text in
+  the rendered slides, and a delivery note that flags the channel total that does not add up
+  (620 + 480 + 230 = 1,330, not 1,280) and the label-platform launch date (2026-11-15) that has
+  already passed.
+context:
+  scaffold_script: place-files.sh
